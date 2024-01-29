@@ -1,5 +1,3 @@
-# OpenWars map format
-
 **Note:** the purpose of this document is not to provide the most accurate, or
 up-to-date information possible, but to provide satisfactory documentation for
 those who want to create OpenWars map editors.
