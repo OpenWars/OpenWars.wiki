@@ -34,19 +34,19 @@ of chunk:
 
 ## Chunks list
 
-### Chunks list: "MHDR"
+### MHDR
 
 This chunk contains the map's width and height, in tiles, as base-1 Big-Endian
 unsigned 16-bit integers.
 
 This chunk MUST be the first one in the file.
 
-### Chunks list: "MEND"
+### MEND
 
 This chunk marks the end of the file, and tells the decoder that no further
 chunks may be processed, even if the file still goes.
 
-### Chunks list: "MTEX"
+### MTEX
 
 This chunk constains the "external" (not included in the map itself) tiles
 textures to be loaded.
@@ -59,7 +59,7 @@ is stored in the user's game directory (e.g.: `~/.config/openwars`), or by a
 '`.`', which will signal that the file is stored in the same directory as the
 map.
 
-### Chunks list: "MTIN"
+### MTIN
 
 This chunk provides information about the tile texture to be loaded.
 
@@ -74,7 +74,7 @@ The structure of this chunk is as follows:
 
 Texture format e.g.: "PNG", "QOI", "GIF".
 
-### Chunks list: "MROW"
+### MROW
 
 This chunk provides a serie of tiles to be placed on the map.
 It consists of the X and Y offset (stored as Big-Endian 16-bit unsigned
