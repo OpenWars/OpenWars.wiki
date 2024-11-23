@@ -1,0 +1,26 @@
+You can download OpenWars' source code from either our [Releases](https://github.com/OpenWars/OpenWars/releases) (click on `Source`) or from Git.
+
+## Linux/Mac
+
+OpenWars has several dependencies.
+* [`raylib`](https://github.com/raysan5/raylib)
+* lua
+* sol2
+* [`clay`](https://github.com/nicbarker/clay)
+
+In the case of Sol2 and Clay, they're included as a sub-module in git.
+
+```sh
+git submodule init
+git submodule update
+```
+
+Follow their respective instructions on building and installing.
+
+For convenience, you can use CMake:
+```sh
+mkdir out
+cd out
+cmake ..
+```
+`make` is also available.
