@@ -4,7 +4,7 @@ You can download OpenWars' source code from either our [Releases](https://github
 OpenWars has several dependencies.
 * [`raylib`](https://github.com/raysan5/raylib)
 * lua
-* sol2
+* [`sol2`](https://github.com/ThePhD/sol2)
 * [`clay`](https://github.com/nicbarker/clay)
 
 In the case of Sol2 and Clay, they're included as a sub-module in git.
