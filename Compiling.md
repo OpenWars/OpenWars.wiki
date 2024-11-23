@@ -1,7 +1,6 @@
 You can download OpenWars' source code from either our [Releases](https://github.com/OpenWars/OpenWars/releases) (click on `Source`) or from Git.
 
 ## Linux/Mac
-
 OpenWars has several dependencies.
 * [`raylib`](https://github.com/raysan5/raylib)
 * lua
@@ -24,3 +23,6 @@ cd out
 cmake ..
 ```
 `make` is also available.
+
+## Windows
+We're not actively supporting other platforms (yet). But technically, you could build OpenWars on Windows with the appropiate setup.
