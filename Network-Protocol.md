@@ -1,5 +1,5 @@
 Networking works are still in discussion.
 
-Latest protocol proposal is [here](https://gist.github.com/ilaicraftYT/6167bd76f80dd99bc14fcb65896f9cdd).
+Latest protocol proposal is [here](https://gist.github.com/ilaicraftYT/dea58cfdc6facbbabe5ecf10f1f35a11).
 
 The approved, final protocol will be posted here.
