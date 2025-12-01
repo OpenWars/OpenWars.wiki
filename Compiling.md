@@ -1,5 +1,8 @@
 You can download OpenWars' source code from either our [Releases](https://github.com/OpenWars/OpenWars/releases) (click on `Source`) or from Git.
 
+> [!IMPORTANT]
+> This is no longer up to date. We're making big changes on this so until we've reached a stable point this won't get updated. But reading the latest CMakeLists.txt may be easier than to wait for it.
+
 ## Linux/Mac
 OpenWars has several dependencies.
 * [`raylib`](https://github.com/raysan5/raylib)
